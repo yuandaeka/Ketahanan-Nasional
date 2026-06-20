@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketahanan Ekonomi Nasional | Project Citizen</title>
+  <meta name="description" content="Website edukasi interaktif tentang dampak krisis ekonomi, penguatan dollar, kenaikan BBM, evaluasi MBG, dan peran generasi muda dalam ketahanan nasional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a href="#top" class="brand" aria-label="Kembali ke beranda">
+        <span class="brand-mark">KN</span>
+        <span>
+          <strong>Ketahanan Nasional</strong>
+          <small>Project Citizen II</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#dollar">Dollar & Dompet</a>
+        <a href="#policy">Policy Review</a>
+        <a href="#aksi">Zonasi Aksi</a>
+        <a href="#observasi">Observasi</a>
+        <button class="theme-btn" id="themeBtn" type="button">🌙 Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Dampak Krisis Ekonomi terhadap Ketahanan Nasional</p>
+        <h1>Kenapa Dollar Naik Bisa Bikin Dompet Anak Muda Ikut Tertekan?</h1>
+        <p class="hero-text">Website ini menyajikan edukasi analitis tentang pelemahan Rupiah, tekanan IHSG, kenaikan BBM, evaluasi kebijakan MBG, dan peran generasi muda sebagai agen literasi ekonomi.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#dashboard">Lihat Dashboard</a>
+          <a class="btn secondary" href="#dollar">Mulai Interaktif</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>isu utama</span></div>
+          <div><strong>4</strong><span>fitur edukasi</span></div>
+          <div><strong>100%</strong><span>siap deploy</span></div>
+        </div>
+      </div>
+      <div class="hero-card reveal delay-1" aria-label="Ringkasan isu ekonomi">
+        <div class="pulse-card">
+          <span class="live-dot"></span> Analisis Edukasi
+        </div>
+        <div class="wallet-visual">
+          <div class="coin coin-a">$</div>
+          <div class="phone">
+            <div class="phone-top"></div>
+            <h3>My Wallet</h3>
+            <p>Rp makin sensitif terhadap isu global</p>
+            <div class="bar"><span style="--w: 82%"></span></div>
+            <div class="mini-grid">
+              <span>Gadget</span><b>Naik</b>
+              <span>Jajan</span><b>Naik</b>
+              <span>BBM</span><b>Naik</b>
+            </div>
+          </div>
+          <div class="coin coin-b">Rp</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="dashboard">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Dashboard / Beranda</p>
+        <h2>Analisis Makro yang Dibuat Mudah Dipahami</h2>
+        <p>Angka pada dashboard ini bersifat simulasi edukatif sesuai brief. Untuk data real-time, bagian JavaScript dapat dihubungkan ke API kurs, saham, atau data pemerintah.</p>
+      </div>
+
+      <div class="metric-grid reveal delay-1">
+        <article class="metric-card danger">
+          <span>Rupiah vs Dollar</span>
+          <strong>Rp17.700+</strong>
+          <small>Simulasi posisi tekanan kurs</small>
+        </article>
+        <article class="metric-card warning">
+          <span>IHSG</span>
+          <strong>5.300–6.200</strong>
+          <small>Zona fluktuasi pasar modal</small>
+        </article>
+        <article class="metric-card info">
+          <span>Pertamax</span>
+          <strong>Rp16.250/L</strong>
+          <small>Harga nonsubsidi dalam brief</small>
+        </article>
+        <article class="metric-card success">
+          <span>Pertalite</span>
+          <strong>Rp10.000/L</strong>
+          <small>Harga subsidi dalam brief</small>
+        </article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="panel reveal">
+          <div class="panel-title">
+            <h3>Grafik Tekanan Ekonomi</h3>
+            <select id="chartSelect" aria-label="Pilih grafik">
+              <option value="rupiah">Rupiah vs Dollar</option>
+              <option value="ihsg">IHSG</option>
+              <option value="bbm">Harga BBM</option>
+            </select>
+          </div>
+          <canvas id="mainChart" width="900" height="420" aria-label="Grafik interaktif"></canvas>
+          <p class="chart-caption" id="chartCaption">Semakin tinggi kurs USD, semakin besar biaya impor yang dapat menekan harga barang harian.</p>
+        </article>
+
+        <aside class="panel insight-panel reveal delay-1">
+          <h3>Efek Domino</h3>
+          <div class="timeline">
+            <div><b>01</b><span>Dollar menguat</span></div>
+            <div><b>02</b><span>Bahan impor makin mahal</span></div>
+            <div><b>03</b><span>Biaya produksi naik</span></div>
+            <div><b>04</b><span>Harga kuliner, gadget, dan layanan digital ikut terdampak</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section dollar-section" id="dollar">
+      <div class="container two-col">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Edukasi Interaktif</p>
+          <h2>Kenapa Dollar “Beriklan” di Dompetmu?</h2>
+          <p>Pilih skenario di bawah untuk melihat bagaimana penguatan Dollar bisa masuk ke kehidupan anak muda, bahkan tanpa kita sadar.</p>
+          <div class="scenario-tabs" role="tablist" aria-label="Skenario dampak dollar">
+            <button class="tab active" data-scenario="food">Anak Kos</button>
+            <button class="tab" data-scenario="tech">Gadget</button>
+            <button class="tab" data-scenario="digital">Digital Life</button>
+          </div>
+        </div>
+        <article class="scenario-card reveal delay-1" id="scenarioCard">
+          <div class="scenario-icon">🍜</div>
+          <h3>Gandum impor naik</h3>
+          <p>Ketika Dollar menguat, bahan baku seperti gandum dan kedelai bisa lebih mahal. Dampaknya, mi instan, gorengan, dan makanan anak kos berpotensi ikut naik.</p>
+          <div class="scenario-flow"><span>USD naik</span><span>→</span><span>Bahan baku naik</span><span>→</span><span>Jajan naik</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container calculator-section">
+      <div class="calc-card reveal">
+        <div>
+          <p class="eyebrow">Simulasi My Wallet</p>
+          <h2>Kalkulator Dampak Kurs</h2>
+          <p>Masukkan harga layanan digital berbasis USD, lalu lihat estimasi biaya dalam Rupiah.</p>
+        </div>
+        <div class="calculator">
+          <label>Harga dalam USD
+            <input id="usdInput" type="number" min="0" value="10" />
+          </label>
+          <label>Kurs Rupiah
+            <input id="rateInput" type="number" min="0" value="17700" />
+          </label>
+          <button class="btn primary" id="calcBtn" type="button">Hitung</button>
+          <output id="calcOutput">Rp177.000</output>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="policy">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Ruang Kritik & Evaluasi Kebijakan</p>
+        <h2>Policy Review: Program MBG dan Kontrol Sosial Berbasis Data</h2>
+        <p>Bagian ini dikemas objektif: bukan sekadar mengkritik, tetapi memetakan masalah, risiko, dan solusi yang dapat ditindaklanjuti.</p>
+      </div>
+      <div class="policy-grid">
+        <article class="policy-card reveal">
+          <span class="tag">Masalah 1</span>
+          <h3>Sistem Pendataan Lemah</h3>
+          <p>Penyaluran rawan salah sasaran ketika data penerima manfaat tidak diperbarui, tidak diverifikasi, atau tidak sesuai kondisi lapangan.</p>
+        </article>
+        <article class="policy-card reveal delay-1">
+          <span class="tag">Masalah 2</span>
+          <h3>Manajemen Mitra Belum Merata</h3>
+          <p>Standardisasi dapur, kualitas gizi, kebersihan, dan distribusi perlu diaudit agar program sosial tidak kehilangan kepercayaan publik.</p>
+        </article>
+        <article class="policy-card reveal delay-2">
+          <span class="tag">Solusi</span>
+          <h3>Audit, Transparansi, dan Pelibatan Publik</h3>
+          <p>Libatkan sekolah, mahasiswa, komunitas, dan warga untuk melaporkan kendala secara terbuka melalui kanal evaluasi digital.</p>
+        </article>
+      </div>
+      <div class="infographic reveal">
+        <div class="info-step"><b>Data</b><span>Kumpulkan temuan observasi</span></div>
+        <div class="info-arrow">→</div>
+        <div class="info-step"><b>Analisis</b><span>Bedakan fakta dan opini</span></div>
+        <div class="info-arrow">→</div>
+        <div class="info-step"><b>Solusi</b><span>Ajukan rekomendasi realistis</span></div>
+        <div class="info-arrow">→</div>
+        <div class="info-step"><b>Aksi</b><span>Sebarkan literasi publik</span></div>
+      </div>
+    </section>
+
+    <section class="section action-section" id="aksi">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Zonasi Aksi</p>
+          <h2>Generasi Muda & Ketahanan Nasional</h2>
+          <p>Ketahanan nasional bukan hanya urusan negara. Anak muda bisa ikut menjaga stabilitas lewat kebiasaan kecil yang konsisten.</p>
+        </div>
+        <div class="action-grid">
+          <article class="action-card reveal"><span>01</span><h3>Belanja Lebih Bijak</h3><p>Kurangi konsumsi barang impor yang tidak mendesak dan mulai pilih produk lokal berkualitas.</p></article>
+          <article class="action-card reveal delay-1"><span>02</span><h3>Hemat Energi & Mobilitas</h3><p>Gunakan transportasi umum, nebeng produktif, atau atur perjalanan agar biaya BBM tidak membengkak.</p></article>
+          <article class="action-card reveal delay-2"><span>03</span><h3>Literasi Keuangan Mikro</h3><p>Catat pengeluaran, pahami inflasi, dan bedakan kebutuhan, keinginan, serta gengsi.</p></article>
+          <article class="action-card reveal delay-3"><span>04</span><h3>Kontrol Sosial Santun</h3><p>Kritisi kebijakan dengan data, bukan hoaks. Gunakan media digital untuk edukasi publik.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="observasi">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Instrumen Project Citizen</p>
+        <h2>Fokus Observasi Lapangan</h2>
+        <p>Gunakan checklist ini untuk mengumpulkan data dari mahasiswa, pemuda, atau masyarakat sekitar kampus/kos.</p>
+      </div>
+      <div class="accordion reveal">
+        <button class="accordion-btn active">Dampak Riil Dollar & BBM <span>−</span></button>
+        <div class="accordion-content open">
+          <ul>
+            <li>Kenaikan harga laptop, smartphone, dan komponen PC.</li>
+            <li>Kenaikan harga makanan sekitar kampus/kos.</li>
+            <li>Biaya software, streaming, top-up game, dan layanan digital berbasis USD.</li>
+          </ul>
+        </div>
+        <button class="accordion-btn">Literasi Finansial Global <span>+</span></button>
+        <div class="accordion-content">
+          <ul>
+            <li>Pemahaman hubungan kebijakan The Fed dengan nilai Rupiah.</li>
+            <li>Miskonsepsi bahwa Dollar hanya urusan investor atau orang kaya.</li>
+            <li>Persepsi anak muda terhadap inflasi dan daya beli.</li>
+          </ul>
+        </div>
+        <button class="accordion-btn">Sentimen Publik terhadap MBG <span>+</span></button>
+        <div class="accordion-content">
+          <ul>
+            <li>Ketepatan sasaran penerima manfaat.</li>
+            <li>Masalah eksekusi, pendataan, dan distribusi.</li>
+            <li>Rekomendasi warga agar program berjalan lebih efektif.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section">
+      <div class="container quiz-card reveal">
+        <div>
+          <p class="eyebrow">Mini Quiz</p>
+          <h2>Cek Pemahamanmu</h2>
+          <p id="quizQuestion">Jika Dollar menguat, barang impor cenderung menjadi...</p>
+        </div>
+        <div class="quiz-options" id="quizOptions">
+          <button data-correct="true">Lebih mahal dalam Rupiah</button>
+          <button data-correct="false">Selalu lebih murah</button>
+          <button data-correct="false">Tidak ada dampak sama sekali</button>
+        </div>
+        <p class="quiz-feedback" id="quizFeedback"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ketahanan Ekonomi Nasional</h3>
+        <p>Produk akhir Project Citizen II berbasis website edukasi dan informasi analitis.</p>
+      </div>
+      <div>
+        <strong>Menu</strong>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#dollar">Dollar & Dompet</a>
+        <a href="#policy">Policy Review</a>
+      </div>
+      <div>
+        <strong>Catatan Deploy</strong>
+        <p>Upload semua file ke Netlify, Vercel, GitHub Pages, atau Firebase Hosting.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
